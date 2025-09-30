@@ -1,0 +1,11 @@
+﻿@model Wordle.Models.Word
+<h1>Details</h1>
+<dl class="row">
+    <dt class="col-sm-2">Letters</dt>
+    <dd class="col-sm-10">@Model.Letters</dd>
+    <dt class="col-sm-2">Length</dt>
+    <dd class="col-sm-10">@Model.Length</dd>
+    <dt class="col-sm-2">Created</dt>
+    <dd class="col-sm-10">@Model.Created</dd>
+</dl>
+<p><a asp-action="Edit" asp-route-id="@Model.Id">Edit</a> | <a asp-action="Index">Back to List</a></p>
